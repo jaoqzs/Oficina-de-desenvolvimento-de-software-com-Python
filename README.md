@@ -69,8 +69,8 @@ Funções, estruturas de dados, POO e interface gráfica.
 1. Tenha o [Python 3.10 ou superior](https://www.python.org/downloads/) instalado.
 2. Clone o repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-   cd NOME-DO-REPOSITORIO
+   git clone https://github.com/jaoqzs/Oficina-de-desenvolvimento-de-software-com-Python.git
+   cd Oficina-de-desenvolvimento-de-software-com-Python
    ```
 3. Execute qualquer arquivo:
    ```bash
@@ -93,3 +93,5 @@ Funções, estruturas de dados, POO e interface gráfica.
 ## 👤 Autor
 
 Feito por **Neto** durante a oficina, como parte dos meus estudos em programação.
+
+[![GitHub](https://img.shields.io/badge/GitHub-jaoqzs-181717?logo=github)](https://github.com/jaoqzs)
